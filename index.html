@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leixin Cai (蔡磊鑫) | 北京邮电大学 BUPT · RDMA &amp; AI Infrastructure</title>
+<meta name="description" content="蔡磊鑫（Leixin Cai），北京邮电大学（BUPT）。研究方向为数据中心网络、RDMA 拥塞控制与大模型训练、推理通信优化。论文包括 RECAP、Mercury 和 TCC。Research and publications in datacenter networking and AI infrastructure.">
+<meta name="author" content="Leixin Cai">
+<meta property="og:title" content="Leixin Cai (蔡磊鑫) · BUPT · AI Infrastructure and Datacenter Networking">
+<meta property="og:description" content="RDMA transport and communication for large language model training and inference at BUPT.">
+<link rel="canonical" href="https://lemuelchase.github.io/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://lemuelchase.github.io/">
+<meta property="og:image" content="https://lemuelchase.github.io/avatar.jpg">
+<link rel="icon" href="avatar.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","inLanguage":"en","mainEntity":{"@type":"Person","name":"Leixin Cai","alternateName":"蔡磊鑫","affiliation":{"@type":"CollegeOrUniversity","name":"Beijing University of Posts and Telecommunications","alternateName":"北京邮电大学"},"sameAs":["https://github.com/LemuelChase","https://orcid.org/0009-0004-9831-2578","https://atomgit.com/Lemuel_"],"knowsAbout":["AI Infrastructure","Datacenter Networking","RDMA","Congestion Control","LLM Inference"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Beijing University of Posts and Telecommunications","alternateName":"北京邮电大学"},{"@type":"HighSchool","name":"Jiujiang No. 1 High School","alternateName":"江西省九江第一中学"}],"award":["Huawei Scholarship","Special-Class Scholarship","Outstanding Graduate Student, BUPT"],"@id":"https://lemuelchase.github.io/#person","url":"https://lemuelchase.github.io/","identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0009-0004-9831-2578"},"image":"https://lemuelchase.github.io/avatar.jpg"},"@id":"https://lemuelchase.github.io/#profile","url":"https://lemuelchase.github.io/","name":"Leixin Cai (蔡磊鑫) | AI Infrastructure · RDMA · BUPT","mentions":[{"@type":"ScholarlyArticle","@id":"https://doi.org/10.1145/3828161.3857865","url":"https://doi.org/10.1145/3828161.3857865","name":"RECAP: Authority-Aware Congestion Control for Packet-Sprayed RDMA Networks","headline":"RECAP: Authority-Aware Congestion Control for Packet-Sprayed RDMA Networks","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1145/3828161.3857865"},"datePublished":"2026","isPartOf":{"@type":"CreativeWork","name":"Proceedings of the 2026 ACM Symposium on Cloud Computing Volume 2"},"author":[{"@id":"https://lemuelchase.github.io/#person"},{"@type":"Person","name":"Jiao Zhang"},{"@type":"Person","name":"Yuxiang Wang"},{"@type":"Person","name":"Xiaolin Wang"},{"@type":"Person","name":"Haoyu Zhang"},{"@type":"Person","name":"Huimin Luo"}]},{"@type":"ScholarlyArticle","@id":"https://doi.org/10.1109/tnsm.2026.3692452","url":"https://doi.org/10.1109/tnsm.2026.3692452","name":"Mercury: Multipath Spraying for Joint Congestion and Reordering Control in RDMA","headline":"Mercury: Multipath Spraying for Joint Congestion and Reordering Control in RDMA","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1109/tnsm.2026.3692452"},"datePublished":"2026","isPartOf":{"@type":"Periodical","name":"IEEE Transactions on Network and Service Management"},"author":[{"@type":"Person","name":"Yuxiang Wang"},{"@type":"Person","name":"Jiao Zhang"},{"@id":"https://lemuelchase.github.io/#person"},{"@type":"Person","name":"Tao Huang"}]},{"@type":"ScholarlyArticle","@id":"https://doi.org/10.1109/cbd69312.2025.00015","url":"https://doi.org/10.1109/cbd69312.2025.00015","name":"TCC: Token-Based Congestion Control at Transport Layer for RDMA in AI Datacenter Networks","headline":"TCC: Token-Based Congestion Control at Transport Layer for RDMA in AI Datacenter Networks","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1109/cbd69312.2025.00015"},"datePublished":"2025","isPartOf":{"@type":"CreativeWork","name":"2025 Thirteenth International Conference on Advanced Cloud and Big Data (CBD)"},"author":[{"@id":"https://lemuelchase.github.io/#person"},{"@type":"Person","name":"Chenyang Wen"},{"@type":"Person","name":"Jiao Zhang"},{"@type":"Person","name":"Yuxiang Wang"},{"@type":"Person","name":"Bohua Xu"}]},{"@type":"ScholarlyArticle","@id":"https://doi.org/10.1109/icccn65249.2025.11133854","url":"https://doi.org/10.1109/icccn65249.2025.11133854","name":"Mercury: A Dynamic Multi-path Packet Spraying Scheme for RDMA Networks","headline":"Mercury: A Dynamic Multi-path Packet Spraying Scheme for RDMA Networks","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1109/icccn65249.2025.11133854"},"datePublished":"2025","isPartOf":{"@type":"CreativeWork","name":"2025 34th International Conference on Computer Communications and Networks (ICCCN)"},"author":[{"@type":"Person","name":"Yuxiang Wang"},{"@type":"Person","name":"Jiao Zhang"},{"@type":"Person","name":"Zirui Wan"},{"@id":"https://lemuelchase.github.io/#person"},{"@type":"Person","name":"Shuo Wang"},{"@type":"Person","name":"Tao Huang"}]}]}</script>
+<script defer src="site.js"></script></head>
+<body id="top">
+<a class="skip" href="#about">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="#top" aria-label="Leixin Cai · Back to top"><svg class="i mark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4l8 8-8 8z M4 12h16M12 4v16"/><g fill="currentColor" stroke="white" stroke-width="1.1"><circle cx="4" cy="12" r="3.3"/><circle cx="12" cy="4" r="3.3"/><circle cx="20" cy="12" r="3.3"/><circle cx="12" cy="20" r="3.3"/></g></svg>Leixin Cai</a>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#honors">Honors</a></nav>
+</div></header>
+<div class="wrap layout">
+<aside><div class="bio"><img src="avatar.jpg" width="176" height="176" alt="Leixin Cai’s GitHub avatar">
+<div class="identity"><h1>Leixin Cai</h1><div class="alias" lang="zh-CN">蔡磊鑫</div>
+<div class="school">Beijing University of Posts and Telecommunications</div>
+<div class="topics">AI Infrastructure · RDMA</div></div></div>
+<div class="profiles"><a href="https://github.com/LemuelChase" target="_blank" rel="noopener noreferrer"><svg class="i git" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 1C5.9 1 1 5.9 1 12a11 11 0 0 0 7.52 10.44c.55.1.75-.24.75-.53v-2.07c-3.06.67-3.7-1.3-3.7-1.3-.5-1.28-1.23-1.62-1.23-1.62-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.19 3.2.91.09-.71.38-1.19.7-1.46-2.45-.28-5.02-1.23-5.02-5.44 0-1.2.43-2.19 1.14-2.96-.11-.28-.49-1.4.11-2.91 0 0 .93-.3 3.03 1.12a10.52 10.52 0 0 1 5.51 0c2.11-1.42 3.03-1.12 3.03-1.12.6 1.51.22 2.63.11 2.91.71.77 1.13 1.75 1.13 2.96 0 4.23-2.58 5.16-5.04 5.44.39.34.74 1.01.74 2.04v3.04c0 .3.2.64.76.53A11 11 0 0 0 23 12C23 5.9 18.1 1 12 1Z"/></svg>GitHub<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://atomgit.com/Lemuel_" target="_blank" rel="noopener noreferrer"><svg class="i atom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 7v10l-9 5-9-5V7z M3 7l9 5 9-5m-9 5v10m0-20v5"/></svg>AtomGit<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://orcid.org/0009-0004-9831-2578" target="_blank" rel="noopener noreferrer"><svg class="i orcid" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><path stroke="white" d="M7.3 10v7m0-10v.2M11 7v10h2.5a5 5 0 0 0 0-10z"/></svg>ORCID<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></aside>
+<main>
+<section id="about">
+<div class="heading"><h2>About Me</h2><button id="translate" aria-controls="zh" aria-expanded="false" lang="zh-CN"><svg class="i translation" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12M8 2v3m3 0c-.4 5-4 9-9 12M5 9q2 4 6 6m1 6 5-12 5 12m-8-4h6"/></svg>中文简介<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button></div>
+<div id="zh" lang="zh-CN" hidden>我是蔡磊鑫，来自北京邮电大学。我的研究方向是数据中心网络与 AI 基础设施，主要关注 RDMA 拥塞控制和大模型训练、推理中的通信问题。平时喜欢踢足球、打羽毛球和乒乓球，也喜欢旅行、阅读和看电影。</div>
+<p>Hi, I’m <strong>Leixin Cai</strong> (<span lang="zh-CN">蔡磊鑫</span>) at <a href="https://www.bupt.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing University of Posts and Telecommunications</a> (BUPT). I work on <strong>datacenter networking</strong> and <strong>AI infrastructure</strong>, with a particular interest in RDMA congestion control and communication for large language model training and inference.</p>
+<p>What interests me most is how decisions at the network layer play out in a running AI system. In distributed training, I look at which transfers determine when the next computation can begin. In inference, I’m interested in when to move cached attention states so that the GPU can keep working.</p>
+<p>Outside the lab, I enjoy playing football, badminton, and table tennis. I also love to travel, read, and explore films from around the world.</p>
+</section>
+<section id="publications">
+<div class="heading"><h2>Publications</h2><a class="minor" href="papers.bib" download><svg class="i book" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q6 2 2 5v14q5-3 10 0 5-3 10 0V5q-4-3-10 1v13"/></svg>Download BibTeX</a></div>
+<article id="recap">
+ <div class="venue" title="2026 ACM Symposium on Cloud Computing, Vol. 2"><b>ACM SoCC</b><span>2026</span></div>
+ <div class="paper"><h3><a href="https://doi.org/10.1145/3828161.3857865" target="_blank" rel="noopener noreferrer">RECAP: Authority-Aware Congestion Control for Packet-Sprayed RDMA Networks</a></h3>
+ <div class="authors"><strong>Leixin Cai</strong>, Jiao Zhang, Yuxiang Wang, Xiaolin Wang, Haoyu Zhang, Huimin Luo</div>
+ <div class="tools"><a href="https://doi.org/10.1145/3828161.3857865" target="_blank" rel="noopener noreferrer">Paper<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://acmsocc.org/2026/socc26-program-papers.html#paper-470" target="_blank" rel="noopener noreferrer">Program<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><button aria-expanded="false" aria-controls="recap-sum">Overview<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button><button aria-expanded="false" aria-controls="recap-bib">BibTeX<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button></div>
+ <div class="more" id="recap-sum" hidden>A packet-sprayed flow can see congestion on just one of its paths. RECAP distinguishes ECN marks, changes in delay, and pressure at the receiver when deciding how to adjust the sending window.</div>
+ <div class="more" id="recap-bib" hidden><button class="copybtn"><svg class="i copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></svg><span>Copy</span></button><pre>@inproceedings{cai2026recap,
+  author = {Leixin Cai and Jiao Zhang and Yuxiang Wang and Xiaolin Wang and Haoyu Zhang and Huimin Luo},
+  title = {{RECAP: Authority-Aware Congestion Control for Packet-Sprayed RDMA Networks}},
+  booktitle = {Proceedings of the 2026 ACM Symposium on Cloud Computing Volume 2},
+  year = {2026},
+  pages = {232--245},
+  doi = {10.1145/3828161.3857865}
+}</pre></div></div></article><article id="tnsm">
+ <div class="venue" title="IEEE Transactions on Network and Service Management"><b>IEEE TNSM</b><span>2026</span></div>
+ <div class="paper"><h3><a href="https://doi.org/10.1109/TNSM.2026.3692452" target="_blank" rel="noopener noreferrer">Mercury: Multipath Spraying for Joint Congestion and Reordering Control in RDMA</a></h3>
+ <div class="authors">Yuxiang Wang, Jiao Zhang, <strong>Leixin Cai</strong>, Tao Huang</div>
+ <div class="tools"><a href="https://doi.org/10.1109/TNSM.2026.3692452" target="_blank" rel="noopener noreferrer">Paper<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><button aria-expanded="false" aria-controls="tnsm-sum">Overview<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button><button aria-expanded="false" aria-controls="tnsm-bib">BibTeX<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button></div>
+ <div class="more" id="tnsm-sum" hidden>Sending packets over several paths can use spare capacity, but different path delays can reorder packets. We study how Mercury can control both congestion and reordering in RDMA networks.</div>
+ <div class="more" id="tnsm-bib" hidden><button class="copybtn"><svg class="i copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></svg><span>Copy</span></button><pre>@article{wang2026mercury,
+  author = {Yuxiang Wang and Jiao Zhang and Leixin Cai and Tao Huang},
+  title = {{Mercury: Multipath Spraying for Joint Congestion and Reordering Control in RDMA}},
+  journal = {IEEE Transactions on Network and Service Management},
+  year = {2026},
+  volume = {23},
+  pages = {4617--4631},
+  doi = {10.1109/TNSM.2026.3692452}
+}</pre></div></div></article><article id="cbd">
+ <div class="venue" title="13th International Conference on Advanced Cloud and Big Data"><b>IEEE CBD</b><span>2025</span></div>
+ <div class="paper"><h3><a href="https://doi.org/10.1109/CBD69312.2025.00015" target="_blank" rel="noopener noreferrer">TCC: Token-Based Congestion Control at Transport Layer for RDMA in AI Datacenter Networks</a></h3>
+ <div class="authors"><strong>Leixin Cai</strong>, Chenyang Wen, Jiao Zhang, Yuxiang Wang, Bohua Xu</div>
+ <div class="tools"><a href="https://doi.org/10.1109/CBD69312.2025.00015" target="_blank" rel="noopener noreferrer">Paper<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><button aria-expanded="false" aria-controls="cbd-sum">Overview<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button><button aria-expanded="false" aria-controls="cbd-bib">BibTeX<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button></div>
+ <div class="more" id="cbd-sum" hidden>TCC combines rate suggestions from switches with feedback aggregated at the receiver. A token pool at the sender regulates transmission. We evaluate the design in ns-3 and on a prototype using DPDK and P4 switches.</div>
+ <div class="more" id="cbd-bib" hidden><button class="copybtn"><svg class="i copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></svg><span>Copy</span></button><pre>@inproceedings{cai2025tcc,
+  author = {Leixin Cai and Chenyang Wen and Jiao Zhang and Yuxiang Wang and Bohua Xu},
+  title = {{TCC: Token-Based Congestion Control at Transport Layer for RDMA in AI Datacenter Networks}},
+  booktitle = {2025 Thirteenth International Conference on Advanced Cloud and Big Data (CBD)},
+  year = {2025},
+  pages = {1--5},
+  doi = {10.1109/CBD69312.2025.00015}
+}</pre></div></div></article><article id="icccn">
+ <div class="venue" title="34th International Conference on Computer Communications and Networks"><b>ICCCN</b><span>2025</span></div>
+ <div class="paper"><h3><a href="https://doi.org/10.1109/ICCCN65249.2025.11133854" target="_blank" rel="noopener noreferrer">Mercury: A Dynamic Multi-path Packet Spraying Scheme for RDMA Networks</a></h3>
+ <div class="authors">Yuxiang Wang, Jiao Zhang, Zirui Wan, <strong>Leixin Cai</strong>, Shuo Wang, Tao Huang</div>
+ <div class="tools"><a href="https://doi.org/10.1109/ICCCN65249.2025.11133854" target="_blank" rel="noopener noreferrer">Paper<svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><button aria-expanded="false" aria-controls="icccn-sum">Overview<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button><button aria-expanded="false" aria-controls="icccn-bib">BibTeX<svg class="i down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button></div>
+ <div class="more" id="icccn-sum" hidden>Mercury explores how to distribute packets from a single RDMA flow across multiple paths by adapting the packet spraying policy.</div>
+ <div class="more" id="icccn-bib" hidden><button class="copybtn"><svg class="i copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></svg><span>Copy</span></button><pre>@inproceedings{wang2025mercury,
+  author = {Yuxiang Wang and Jiao Zhang and Zirui Wan and Leixin Cai and Shuo Wang and Tao Huang},
+  title = {{Mercury: A Dynamic Multi-path Packet Spraying Scheme for RDMA Networks}},
+  booktitle = {2025 34th International Conference on Computer Communications and Networks (ICCCN)},
+  year = {2025},
+  pages = {1--6},
+  doi = {10.1109/ICCCN65249.2025.11133854}
+}</pre></div></div></article>
+</section>
+<section id="education">
+<div class="heading"><h2>Education</h2><button id="eduTranslate" lang="zh-CN" aria-controls="academicHistory" aria-pressed="false"><svg class="i translation" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12M8 2v3m3 0c-.4 5-4 9-9 12M5 9q2 4 6 6m1 6 5-12 5 12m-8-4h6"/></svg><span>中文</span></button></div>
+<ol class="timeline" id="academicHistory">
+<li><div class="period"><time>2025</time> – <span class="en">Present</span><span lang="zh-CN">至今</span></div>
+<div class="entry"><div class="en"><h3>Beijing University of Posts and Telecommunications</h3><div>State Key Laboratory of Networking and Switching Technology</div><div class="stage">Master’s student</div><div class="admission">Admitted on BUPT’s recommendation, with the national postgraduate entrance examination waived.</div></div>
+<div lang="zh-CN"><h3>北京邮电大学</h3><div>网络与交换技术全国重点实验室</div><div class="stage">硕士研究生 · 推荐免试入学</div></div></div></li>
+<li><div class="period"><time>2021</time> – <time>2025</time></div>
+<div class="entry"><div class="en"><h3>Beijing University of Posts and Telecommunications</h3><div>School of Information and Communication Engineering</div><div class="stage">Undergraduate studies</div></div>
+<div lang="zh-CN"><h3>北京邮电大学</h3><div>信息与通信工程学院</div><div class="stage">本科</div></div></div></li>
+<li><div class="period"><time>2018</time> – <time>2021</time></div>
+<div class="entry"><div class="en"><h3>Jiujiang No. 1 High School</h3><div class="stage">Senior high school · Jiujiang, Jiangxi, China</div></div>
+<div lang="zh-CN"><h3>江西省九江第一中学</h3><div class="stage">高中 · 江西九江</div></div></div></li>
+<li><div class="period"><time>2015</time> – <time>2018</time></div>
+<div class="entry"><div class="en"><h3>Jiujiang No. 1 High School</h3><div class="stage">Junior high school · Jiujiang, Jiangxi, China</div></div>
+<div lang="zh-CN"><h3>江西省九江第一中学</h3><div class="stage">初中 · 江西九江</div></div></div></li>
+</ol></section>
+<section id="honors">
+<div class="heading"><h2>Honors &amp; Awards</h2><button id="honorsTranslate" lang="zh-CN" aria-controls="honorList" aria-pressed="false"><svg class="i translation" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12M8 2v3m3 0c-.4 5-4 9-9 12M5 9q2 4 6 6m1 6 5-12 5 12m-8-4h6"/></svg><span>中文</span></button></div>
+<ul id="honorList" class="distinctions">
+<li><div class="en"><strong>Huawei Scholarship</strong><span>BUPT · Sponsored by Huawei Technologies</span></div><div lang="zh-CN"><strong>华为奖学金</strong><span>北京邮电大学 · 华为技术有限公司捐赠设立</span></div></li>
+<li><div class="en"><strong>Special-Class Scholarship</strong><span>BUPT</span></div><div lang="zh-CN"><strong>特等奖学金</strong><span>北京邮电大学</span></div></li>
+<li><div class="en"><strong>Outstanding Graduate Student</strong><span>BUPT · University-level honor</span></div><div lang="zh-CN"><strong>校级优秀研究生</strong><span>北京邮电大学</span></div></li>
+</ul></section>
+<footer>© 2026 Leixin Cai <a href="#top">Back to top<svg class="i up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a></footer>
+</main></div></body></html>
