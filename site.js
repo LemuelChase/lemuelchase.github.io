@@ -45,7 +45,7 @@ translate.addEventListener('click',()=>{
  translate.setAttribute('aria-expanded',String(!chinese.hidden));highlight();
 });
 
-document.querySelectorAll('#eduTranslate,#honorsTranslate').forEach(eduButton=>{
+document.querySelectorAll('#eduTranslate,#honorsTranslate,#serviceTranslate').forEach(eduButton=>{
 const historyList=document.getElementById(eduButton.getAttribute('aria-controls'));
 eduButton.addEventListener('click',()=>{
  const zh=historyList.classList.toggle('chinese');
